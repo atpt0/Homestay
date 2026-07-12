@@ -1,0 +1,26 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "roomNumber": "101",
+      "type": "Phòng đơn",
+      "price": 500000,
+      "status": "Trống"
+    },
+    {
+      "id": "2",
+      "roomNumber": "102",
+      "type": "Phòng đôi",
+      "price": 800000,
+      "status": "Đang ở"
+    },
+    {
+      "id": "3",
+      "roomNumber": "103",
+      "type": "Phòng gia đình",
+      "price": 1200000,
+      "status": "Đang dọn dẹp"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
