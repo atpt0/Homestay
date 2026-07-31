@@ -77,7 +77,7 @@ export default function HomePage() {
   const [roomTypes] = useState(MOCK_ROOM_TYPES);
   const [currentImgIdx, setCurrentImgIdx] = useState(0);
 
-  // Tự động chuyển ảnh ở phần "Về chúng tôi" mỗi 4 giây
+ 
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentImgIdx((prev) => (prev + 1) % ABOUT_IMAGES.length);

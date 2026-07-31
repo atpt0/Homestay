@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useParams, useNavigate, useSearchParams } from "react-router-dom";
 import SiteLayout from "@/components/SiteLayout";
 
-// Lucide Icons
+
 import {
   CheckCircle2,
   Star,
@@ -18,7 +18,7 @@ import {
   ShieldAlert,
 } from "lucide-react";
 
-// shadcn/ui components
+
 import {
   Card,
   CardContent,
